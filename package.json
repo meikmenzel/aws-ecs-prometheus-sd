@@ -38,7 +38,7 @@
     "typescript": "^5.9.2"
   },
   "dependencies": {
-    "@aws-sdk/client-ecs": "^3.883.0",
+    "@aws-sdk/client-ecs": "^3.987.0",
     "dotenv": "^17.2.2",
     "express": "^5.1.0"
   }
